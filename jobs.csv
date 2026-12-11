@@ -561,3 +561,64 @@ Renowned for its world-class refining and minting capabilities, MKS PAMP operate
 Its flagship brand, PAMP, is the world’s leading bullion brand, celebrated for its artistry, quality, security, and Swiss excellence. PAMP is also the creator of the iconic Lady Fortuna™, the most coveted and widely recognized bullion bar design in the world.
 
 A trusted partner for financial institutions, industrial users, and investors worldwide, MKS PAMP is at the forefront of responsible sourcing and sustainability. The company actively promotes transparency and ESG principles across the precious metals supply chain, reinforcing its commitment to ethical business practices and long-term sustainability",https://my.linkedin.com/jobs/view/learning-development-manager-at-mks-pamp-4499335449,2027-03-11,
+Senior Backend Engineer,Full-time,Bachelor's Degree,6 - 10 Years,"Wilayah Persekutuan Kuala Lumpur, Malaysia",Business Consulting and Services,2026-09-23,2027-03-11,"🚀 We're hiring: Senior Backend Engineer (Node. js + React)📍 Remote | Full time We're recruiting for a growing Edtech Saa S company. One Node. js backend powers their web platform, their i OS and Android apps and, soon, their public website. You'll own that backend and its APIs, and lead the React front end for the dashboards, admin tools and website. This is a hands-on senior role with real ownership. You'll set the technical standards for the platform and help grow the web team. What you'll do.
+
+• Own the backend architecture, data model and API design, with versioning and documentation for web, mobile and website
+
+• Build multi-tenant, role-based access control, with email, Google and Apple sign-in
+
+• Keep subscriptions correct across Stripe, the Apple App Store and Google Play, verified on the server
+
+• Run the AWS infrastructure (EC 2, Cloud Front, S 3, SES): backups, monitoring, logging and CI/CD, scaling as usage grows
+
+• Keep user data secure and UK GDPR compliant
+
+• Lead the React web app: structure, component standards, state management, and keeping it fast and accessible (WCAG 2. 2 AA)
+
+• Move the marketing site from Word Press into React on the same backend without losing search rankings
+
+• Set the bar for testing and code review, plan two-week sprints, mentor developers and help hire them Tech stack Node. js
+
+• Type Script
+
+• React
+
+• React Native
+
+• REST/JSON
+
+• AWS
+
+• Stripe
+
+• PM 2
+
+• Git
+
+• CI/CDWhat you'll bring
+
+• 6+ years of backend development, mostly in Node. js (ideally Type Script), with 2+ years in a senior or lead role
+
+• Experience designing and running a production multi-tenant Saa S platform with role-based permissions
+
+• Strong data modelling and database design: migrations, backups and performance tuning
+
+• 3+ years of React with Type Script, including leading or structuring a front-end codebase
+
+• Hands-on AWS, plus monitoring, backups and CI/CD
+
+• Subscription billing with Stripe or similar: plans, seats, proration, invoices and webhooks
+
+• Solid security practice: authentication, sessions or tokens, CSRF, OWASP and GDPR
+
+• Automated testing, code review and mentoring experience
+
+• Good written and spoken English, and at least 4 hours' overlap with UK working hours each day Nice to have: edtech experience (SCORM, x API or LTI a plus), App Store and Google Play subscription verification, Word Press to React or Next. js migrations, SSO (Google, Apple, SAML), analytics and data exports at scale, React Native, and connecting interactive web content to an API. The process A 2–3 hour practical task (a small API with role-based access and a React screen that displays its data), followed by interviews including a system-design discussion.👉 To apply, send your CV, links to products you've built or your portfolio, and a short note on the platform you're most proud of and your part in it.hiring nodejs react backendengineer edtech remotejobs",http://www.hidra.co.uk/careers,https://uk.linkedin.com/company/hidra-ltd,HIDRA,https://assets.squarespace.com/universal/images-v6/damask/logo-light.svg,Business Consulting and Services,,Privately Held,http://www.hidra.co.uk,London,"We’re your internal team with an external perspective.
+
+We help startups overcome operational and business challenges with solutions to fit your needs.
+
+Leveraging our experience in Tech, Property, Retail, and Hospitality to develop and implement strategies on time and within budget. 
+
+From early-stage start-ups to fast-scaling businesses, we help you tackle challenges at every stage of growth.",https://my.linkedin.com/jobs/view/senior-backend-engineer-at-hidra-4501012692,2027-03-11,"USD 35,000.00
+ -
+ USD 45,000.00"
