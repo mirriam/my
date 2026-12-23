@@ -1,4 +1,39 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Cloud Security Architect,Full-time,Bachelor's Degree,No Experience Required,Kawasan Sekitar Kuala Lumpur,Information Technology,2026-11-19,2027-03-23,"About Us: Tentacle Tech is an IT and software development consulting company serving some of Malaysia's largest enterprises. We deliver technology solutions, software development services, and IT consulting across multiple industries. We are looking for a talented professional to join our growing team. The Role: As a Cloud Security Architect, you will be the subject matter expert for cloud, application, and cloud-native security architecture within a leading organization in the finance sector. You will design and validate secure environments across multi-cloud and hybrid deployments, ensuring security is built in from design to deployment. What You'll Do:
+
+• Design and validate cloud security architecture covering workloads, applications, containers, and platform services
+
+• Embed secure patterns and Dev Sec Ops practices into delivery pipelines alongside development, cloud, and operations teams
+
+• Represent cloud and application security in solutioning forums and enterprise programs such as Zero Trust and modernization
+
+• Identify, quantify, and communicate cloud and application risks in clear business terms
+
+• Evaluate cloud and application security tools and vendors for fit with governance and automation needs
+
+• Provide authoritative guidance to keep projects secure, compliant, and scalable What We're Looking For:
+
+• 8 to 10 years of experience in a senior cloud or application security role
+
+• Strong expertise in cloud security architecture, application security, and container security
+
+• Hands-on experience with Dev Sec Ops, CI/CD, and security automation
+
+• Bachelor's degree in computer science, Information Security, Software Engineering, or a related field
+
+• Advantageous: certifications such as CCSP, CISSP, CISM, or cloud-provider security credentials (AWS, Azure, Google Cloud)
+
+• Advantageous: Kubernetes security specialization or advanced studies in cloud computing or cybersecurity What We Offer:
+
+• Competitive salary
+
+• Exposure to large-scale, enterprise-level cloud transformation programs
+
+• Training and continuous learning opportunities
+
+• Mentorship and clear career progression
+
+• A supportive, collaborative team environment How to Apply: Apply now with your latest CV or reach out to our recruitment team to learn more.",https://tentacletech.com/careers,https://my.linkedin.com/company/tentacle-technologies-sdn-bhd,TENTACLE SSO SDN BHD,https://media.licdn.com/dms/image/v2/D560BAQHe1B6DNtuYzA/company-logo_200_200/company-logo_200_200/0/1728955390977?e=2147483647&v=beta&t=jNJYJiD-kfyDquOmS-gd4gLapGBE1eb7kraIDf8LZbo,,,,https://tentacletech.com,,"Tentacle Tech is a leading IT consulting and services company, specializing in delivering innovative, customized solutions to businesses across a wide range of industries. With expertise in digital transformation, AI, software development, and data analytics, we help organizations streamline operations, enhance customer experience, and drive growth. Our team of highly skilled professionals is committed to providing scalable, efficient, and cutting-edge technology solutions that meet the unique needs of each client. At Tentacle Tech, we believe in fostering strong partnerships and delivering measurable results for a future-ready business landscape.",https://my.linkedin.com/jobs/view/cloud-security-architect-at-tentacle-sso-sdn-bhd-4504561547,2027-03-23,
 Forward Deployed Engineer - AI/ML,Full-time,,,"Wilayah Persekutuan Kuala Lumpur, Malaysia",IT Services and IT Consulting,2026-12-12,2027-03-23,"KEY RESPONSIBILITIESBuild AI application features and integrations per the AI Architect's design (AI product engineering, AI-native software engineering)Implement AI APIs and services that expose model/agent capabilities to the broader application, including AI agent and AI copilot development Integrate third-party and internal AI components into client systems, including knowledge graph and vector database integrations Write tested, production-grade code across the AI application layer Support AI modernization efforts — migrating legacy features to AI-native equivalents Participate in code and design reviews; raise architectural concerns early Collaborate with AI Architects, Data Scientists, and QA on shared components Communicate blockers and design concerns clearly and early, not after the fact Support client engineering teams directly during delivery REQUIREMENTS & SKILLSAPPLICABLE FOR LOCAL MALAYSIANS ONLY ! 4–8 yrs software engineering with meaningful AI/ML integration experience Strong in at least one major backend stack plus familiarity with AI/ML serving patterns and platform SDKs — Microsoft Azure AI Foundry, AWS Bedrock, Google Vertex AI; open-source SDKs (Lang Chain) a good-to-have Understands the operational realities of AI components (latency, non-determinism, cost)Experience with API integration, authentication, and error-handling patterns for AI services Working familiarity with AI observability and logging patterns Collaborates well with AI Architects, Data Scientists, and QA without needing everything fully specified Communicates blockers and design concerns clearly and early Comfortable working directly with client engineering teams during delivery Reliable — delivers what was scoped, flags what wasn't.",investor_relations@systemsltd.com,https://au.linkedin.com/company/systems-apac,Systems Limited - APAC,https://www.systemsltd.com/themes/custom/sysltd/SystemsLogo-02.svg,IT Services and IT Consulting,2022,Public Company,https://www.systemsltd.com/APAC,"Sydney, New South Wales","Systems APAC, a subsidiary of Pakistan’s largest IT company – Systems Limited, is an SI company with enterprise-class capabilities in digital, data, cloud, and beyond. Our one global team of 7000+ delivers on the promise of digital tomorrow, serving clients across 5 continents. Our digitally-empowered 400+ clientele across public and private institutions is a testament to our unparalleled digital solutions. Standing at the leading curve of digital transformation, we fuse technology and innovation to create holistic value for our clients, people, shareholders, and community as a whole.
 Phone: +97143693525",https://my.linkedin.com/jobs/view/forward-deployed-engineer-ai-ml-at-systems-limited-apac-4505144231,2027-03-23,
 Data Engineer (Malaysia),Full-time,,3 - 5 Years,"Wilayah Persekutuan Kuala Lumpur, Malaysia",IT Services and IT Consulting,2026-11-16,2027-03-23,"As a Data Engineer, you will design, build, and maintain modular data pipelines that support efficient refresh cycles, integrate AI/ML models, and ensure reliable, scalable, and secure data environments. You will collaborate with cross‑functional teams to deliver high‑quality data solutions that meet business and operational needs. What You'll Do and How You'll Succeed Data Pipeline Development Design, develop, and maintain pipelines using Airflow. Build modular and incremental data flows to optimise refresh cycles and minimise redundant runs. Develop ETL/ELT workflows to ingest and transform data from telecom and operational systems. Integrate APIs and external data sources into pipelines. AI/ML Integration & Governance Collaborate with cross‑functional teams to integrate AI/ML models into production environments. Ensure data quality, version control, and governance through documentation and reusable components. Contribute to domain logic validation with business and analytics teams. Optimisation & Troubleshooting Participate in troubleshooting and optimisation of data processes. Ensure reliability, scalability, and performance of data workflows. Implement best practices for access management and governance. We'd Love to Hear From You If... Experience You have 3–7 years of hands‑on experience in data engineering or related roles. You have experience designing incremental and modular pipelines. You have experience integrating APIs and external data sources. Technical Expertise You have strong proficiency in Python, SQL, and modern frameworks (Airflow, Spark). You have working knowledge of Azure data ecosystem (Data Factory, Azure ML, Synapse, Blob Storage, Azure SQL). You have familiarity with AWS services (S 3, ECS, RDS, EC 2). You have strong understanding of data governance, versioning, and access management. Ways of Working You solve problems with structured thinking and clear communication. You collaborate effectively with business, analytics, and engineering teams. You balance technical depth with delivery timelines and operational reliability.---Who We Are Thakral One is a consulting and technology services company headquartered in Singapore, with a pan-Asian presence. We focus primarily around technology-driven consulting, adoption of value-added bespoke solutions, enabling enhanced decision support through data analytics, and embracing possibilities in the cloud. We are heavily inclined towards building capabilities collaboratively with clients and believe strongly in improving grounded and practical outcomes. This approach is possible through our partnership with leading global technology providers and internal R&D teams. Our clients come from Financial Services, Banking, Telco, Government, Healthcare, and Consumer-oriented organisations.",https://www.thakralone.com/careers/,https://sg.linkedin.com/company/thakralone,Thakral One,https://www.thakralone.com/wp-content/uploads/2025/12/New-Logo-2023-white.png,IT Services and IT Consulting,1997,Privately Held,http://www.thakralone.com,Singapore,"Thakral One is a technology consulting and services company headquartered in Singapore, with a pan-Asian presence. We focus primarily around technology-driven consulting, adoption of value-added bespoke solutions, enabling enhanced decision support through data analytics, and embracing possibilities in the cloud. We are heavily inclined towards building capabilities collaboratively with clients and believe strongly in improving grounded and practical outcomes. This approach is possible through our partnership with leading global technology providers and internal R&D teams. Our clients come from Financial Services, Banking, Telco, Government, Healthcare, and Consumer-oriented organisations.
@@ -3455,41 +3490,3 @@ Key Account Specialist (Distributor management),Full-time,,3 - 5 Years,Kuala Lum
 Through its franchise-first approach, Hasbro unlocks value from both new and legacy IP, including MAGIC: THE GATHERING, DUNGEONS & DRAGONS, MONOPOLY, HASBRO GAMES, NERF, TRANSFORMERS, PLAY-DOH and PEPPA PIG, as well as premier partner brands. Powered by its portfolio of thousands of iconic marks and a diversified network of partners and subsidiary studios, Hasbro brings fans together wherever they are, from tabletop to screen. 
 
 For more than a decade, Hasbro has been consistently recognized for its corporate citizenship, including being named one of the 100 Best Corporate Citizens by 3BL Media, a 2025 JUST Capital Industry Leader, one of the 50 Most Community-Minded Companies in the U.S. by the Civic 50, and a Brand that Matters by Fast Company. For more information, visit https://corporate.hasbro.com.",https://my.linkedin.com/jobs/view/key-account-specialist-distributor-management-at-hasbro-4494102388,2027-03-19,
-Make Up Expert,Full-time,Master's Degree,,"Pulau Pinang, Malaysia",Customer Service,2026-12-01,2027-03-19,"At Guerlain, artistry meets innovation. As our Make-Up Expert, you will embody the spirit of the House — transforming every client interaction into a moment of confidence, creativity, and luxury. You are more than an artist — you are a storyteller of beauty, representing the timeless allure of Guerlain. Make-Up Artistry & Customer Sales Services Experience Deliver exceptional make-up artistry that enhances each client’s individuality. Provide personalized consultations — from flawless complexion to signature looks — using Guerlain’s iconic products. Master the Dare to Betechniques to create unforgettable beauty transformations. Achieve set sales targets through engaging demonstrations, link selling, and expert product recommendations. Create an elevated customer experience from the very first “Welcome to Guerlain” to the final touch of lipstick. Strive to achieve your personal sales targets and KPIs — because success is beautiful too. Brand Expertise & Education Stay inspired — attend all brand trainings to deepen your artistry, product, and skincare knowledge. Share new techniques, trends, and product insights with your teammates. Keep the make-up counter immaculate — from tester hygiene to product presentation — reflecting the Maison’s excellence. Ensure all tools and testers are clean, available, and up to Guerlain’s high standards. Image & Presentation Represent Guerlain’s image with pride, grace, and style — your look speaks our language of beauty. Wear the Guerlain uniform and use Guerlain products exclusively during working hours. Embody poise, professionalism, and elegance at all times. Team Collaboration Partner closely with your team and Retail Manager to achieve shared goals. Support team initiatives and maintain positive energy at the counter. Communicate openly and celebrate collective success — teamwork makes beauty shine brighter. Who You Are A passionatemake-up loverwith a flair for artistry and storytelling Confident, creative, and customer-obsessed Luxury-orientedyet approachable and genuine A team player with great energy and drive Impeccably groomed and naturally service-minded Join Guerlain and redefine beauty with confidence and creativity. Become part of a House where art, innovation, and passion meet — and every face you touch becomes a masterpiece.",http://www.guerlain.com,https://fr.linkedin.com/company/guerlain,Guerlain,https://media.licdn.com/dms/image/v2/D560BAQGSQp3DeOoCdw/company-logo_200_200/B56aBHY3KGJQAE-/0/1787904095081?e=2147483647&v=beta&t=kFFEpYAGYyO6LVWRHrF5uT8kmKP-nW28MxG6EHi1kjA,,,Société cotée en bourse,http://www.guerlain.com,,"Welcome to Guerlain, House of Wonders.
-
-Since 1828, Guerlain has always been about revealing wonders – through the crafting of exceptional, audacious fragrances and beauty creations, but also through the development of exceptional, audacious talents.
-
-Through all our products, experiences and commitments, we look ahead and embrace the Art of creating endless wonders of beauty that are ever more respectful of nature and the world's diversity. For our customers and for generations to come.
-
-Guerlain is the House of Wonders. 
-
-Animated by a timeless soul our House is more than just a simple brand. We are a place of transmission. We are a destination for talents.
-
-At Guerlain, our teams don’t just come to work. They come to imagine, invent, create, craft, learn, sublimate… They come to reveal wonders.
-
-At the crossroad of luxury, sustainability and art, our collective quest is running at a fast pace.
-
-Come help us craft, elevate and accelerate our future. We’ll do the same to yours.
-
-Our commitment to you is to create an environment in which you will be empowered and grow as a professional, individual and citizen.
-
-You reveal the wonder in us. We reveal the wonder in you. 
-
-Together, we...
-
-1/ INVENT BEAUTY'S NEXT WONDERS
-Working at Guerlain is shaping beauty ahead of time.
-
-2/ IMAGINE A MORE BEAUTIFUL WORLD
-Working at Guerlain is protecting and transmitting the world’s beauty to the next generations.
-
-3/ ELEVATE ALL OF BEAUTY'S HIGH ARTS
-Working at Guerlain is defining the codes or ultimate Beauty.
-
-4/ REVEAL LIMITLESS BEAUTY, INSPIRED BY THE WORLD'S DIVERSITY
-Working at Guerlain is unleashing your full potential to reveal your uniqueness.
-
-5/ COMPOSE YOUR FUTURE'S UNIQUE FORMULA
-Working at Guerlain is driving your own path while activating a limitless playground.",https://my.linkedin.com/jobs/view/make-up-expert-at-guerlain-4501659374,2027-03-19,"RM 2,500.00
- -
- RM 3,500.00"
